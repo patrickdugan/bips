@@ -19,3 +19,5 @@ Run:
 ```bash
 PYTHON=python3 ./verify.sh
 ```
+
+- [SECOND-PASS-c0a867d.md](SECOND-PASS-c0a867d.md) — second pass on 2026-11-24 at PR head `c0a867d8278921342e7603d70af25c10542da606`: status of F1–F6 and new observations N1–N7. [REPRO-OUTPUT-c0a867d.txt](REPRO-OUTPUT-c0a867d.txt) is the re-run at that head.
